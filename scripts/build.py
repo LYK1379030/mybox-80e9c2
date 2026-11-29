@@ -2567,25 +2567,25 @@ def _emit_clean(site_root, templates):
     _EXTRA_DIRECT = [
         # 【★★4K原盘·2160P】dygang.net 4K区，真2160p原盘磁力（本地标题匹配）
         {"key":"dg_4k","name":"★★4K原盘·2160P","type":1,
-         "api":"https://hdsearch-pages.pages.dev/api?key=tvbox2026hd&src=dg4k",
+         "api":"https://hdsearch-pages.pages.dev/line-dg4k?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0},
         # 【★★1080P蓝光原盘】dygang.net 1080p区
         {"key":"dg_1080","name":"★★1080P蓝光原盘","type":1,
-         "api":"https://hdsearch-pages.pages.dev/api?key=tvbox2026hd&src=dg1080",
+         "api":"https://hdsearch-pages.pages.dev/line-dg1080?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0},
         # 【★★最新电影·原盘】dygang.net 最新电影区
         {"key":"dg_ys","name":"★★最新电影·原盘","type":1,
-         "api":"https://hdsearch-pages.pages.dev/api?key=tvbox2026hd&src=dgys",
+         "api":"https://hdsearch-pages.pages.dev/line-dgys?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0},
         # 【★新6V-4K磁力搜索】只搜 dyg7，返回 4K 2160P + 1080P 磁力
         # 实测搜"四渡"→1条，返回2个磁力（2160p/1080p）；用户客户端实测能播磁力 3840x1608/296Mbps
         {"key":"dy_hd","name":"★新6V-4K磁力","type":1,
-         "api":"https://hdsearch-pages.pages.dev/api?key=tvbox2026hd&src=dy",
+         "api":"https://hdsearch-pages.pages.dev/line-dy?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0,"timeout":30},
         # 【★找剧AI-1080P】只搜 zhaoju1，返回 m3u8 直链
         # 实测搜"凡人修仙传"→19条，详情取6条线路，1080x1916 / 2111-2521kbps
         {"key":"zj_hd","name":"★找剧AI-1080P","type":1,
-         "api":"https://hdsearch-pages.pages.dev/api?key=tvbox2026hd&src=zj",
+         "api":"https://hdsearch-pages.pages.dev/line-zj?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0,"timeout":30},
         # 恢复用户原本能看的高清平铺: 完整版第⑦条4kmg.json的原始配置
         # csp_SixVGuard + jg4k.jar（不是csp_Xb6v/custom_spider.jar，那套平铺是空的）
