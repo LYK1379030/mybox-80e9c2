@@ -1013,10 +1013,13 @@ def tune(cfg, health, lives):
             continue
         r = health.get(a)
         # 不做自动剔除：本机 DNS 污染会误杀好站，无法可靠区分"真死"和"抖动"。
-        # 转圈问题用"统一短 timeout"解决——连不上的站最多 3 秒就跳过。
-        s["timeout"] = 3
+        # 【修复#1·仅完整版】不再统一压 3 秒：完整版高清/成人/老剧站显式 timeout=30，
+        # 压 3 会截断跨境慢站导致"点进去无片/看不了"。
+        # 只对未显式声明 timeout 的站补默认 15，已有值一律保留。
+        if s.get("timeout") is None:
+            s["timeout"] = 15
         if r and r["alive"] and r["ms"] > 0:
-            pass  # 延迟不再改 timeout，统一 8 秒
+            pass  # 延迟不再改 timeout
         if r and not r["alive"]:
             s["_dead_hint"] = r.get("why", "")[:60]
             # 延迟只用于排序，不写进站名：
@@ -1597,10 +1600,11 @@ def _emit(templates, live_texts, report, ch, empty_ok=False):
                         if _cls not in _jar_classes(fn):
                             changed = True
                             continue     # jar 无此类 → 剔除，避免卡死
-                    # 统一压到 3 秒：实测好站响应 500-900ms，3 秒足够；
-                    # 坏站 3 秒跳过，不让 DNS 污染/死站拖到 8 秒。
-                    if _s.get("timeout") != 3:
-                        _s["timeout"] = 3
+                    # 【修复#2·仅完整版】不再统一压 3 秒：完整版高清/成人/老剧站
+                    # 显式 timeout=30，压 3 会截断跨境慢站导致"看不了"。
+                    # 只对未显式声明 timeout 的站补默认 15，已有值一律保留。
+                    if _s.get("timeout") is None:
+                        _s["timeout"] = 15
                         changed = True
                     _kept.append(_s)
                 obj["sites"] = _kept
