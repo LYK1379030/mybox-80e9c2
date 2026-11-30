@@ -309,13 +309,13 @@
     },
     {
       "key": "mg_6v",
-      "name": "4K磁力·6V平铺",
+      "name": "新6V·磁力",
       "type": 3,
       "api": "csp_SixVGuard",
       "ext": "https://www.xb6v.com/",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
       "categories": [
         "电影",
         "电视剧",
@@ -366,7 +366,7 @@
         "篮球",
         "预告片"
       ],
-      "timeout": 30
+      "timeout": 3
     },
     {
       "key": "zuid_hd",
