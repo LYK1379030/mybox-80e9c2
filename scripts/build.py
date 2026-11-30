@@ -1013,9 +1013,9 @@ def tune(cfg, health, lives):
             continue
         r = health.get(a)
         # 不做自动剔除：本机 DNS 污染会误杀好站，无法可靠区分"真死"和"抖动"。
-        # 【修复#1·仅完整版】不再统一压 3 秒：完整版高清/成人/老剧站显式 timeout=30，
-        # 压 3 会截断跨境慢站导致"点进去无片/看不了"。
-        # 只对未显式声明 timeout 的站补默认 15，已有值一律保留。
+        # 【修复#1】不再统一压 3 秒：完整版高清/成人/老剧站显式 timeout=30，
+        # 压 3 会截断跨境慢站导致"点进去无片/看不了"。只对未显式声明 timeout
+        # 的站补默认 15（行业标准普通站值），已有 timeout（含30）一律保留。
         if s.get("timeout") is None:
             s["timeout"] = 15
         if r and r["alive"] and r["ms"] > 0:
@@ -2593,8 +2593,8 @@ def _emit_clean(site_root, templates):
          "searchable":1,"quickSearch":1,"changeable":0,"timeout":30},
         # 恢复用户原本能看的高清平铺: 完整版第⑦条4kmg.json的原始配置
         # csp_SixVGuard + jg4k.jar（不是csp_Xb6v/custom_spider.jar，那套平铺是空的）
-        {"key":"mg_6v","name":"4K磁力·6V平铺","type":3,"api":"csp_SixVGuard",
-         "ext":"https://www.xb6v.com/","searchable":0,"quickSearch":0,"changeable":0},
+        {"key":"mg_6v","name":"新6V·磁力","type":3,"api":"csp_SixVGuard",
+         "ext":"https://www.xb6v.com/","searchable":1,"quickSearch":1,"changeable":1,"timeout":3},
         # 醉影1080P：真实分片ffprobe实测2560kbps/1920x1080，在线流可直接播。
         # 用户要求恢复为纯平铺源(search=0)：按片名搜索返回固定片单不精确，
         # 所以只做浏览，不做搜索；精确搜索交给下面的低码率源。
@@ -2651,7 +2651,9 @@ def _emit_clean(site_root, templates):
         if str(_s.get("type")) == "1" and "provide/vod" in str(_s.get("api", "")):
             _s["filterable"] = 1
             _s.setdefault("changeable", 1)
-        if ("★" in _n or "⓪" in _n or "4K" in _n or "1080P" in _n
+        if str(_s.get("api", "")).startswith("csp_"):
+            pass                        # csp 插件保持原始 timeout（完整版=3s），不覆盖
+        elif ("★" in _n or "⓪" in _n or "4K" in _n or "1080P" in _n
                 or "磁力" in _n or "原盘" in _n):
             _s["timeout"] = 30          # 高清/磁力/平铺源：对齐行业 30s
         else:
