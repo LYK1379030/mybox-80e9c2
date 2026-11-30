@@ -2298,13 +2298,13 @@ HD_SAFE_CATS = [
 
 CLEAN_SITES = [
 
-    {"key": "clean_dzzy", "name": "大众资源", "type": 1,
+    {"key": "clean_dzzy", "name": "在线·大众", "type": 1,
      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
      "searchable": 1, "quickSearch": 1, "changeable": 1, "timeout": 30},
 
     # 老剧专线：1993《神医朱丹溪》等老片在这站（实测 30/30 稳定）
     {
-        "key": "clean_old", "name": "老剧专线", "type": 1,
+        "key": "clean_old", "name": "在线·老剧", "type": 1,
         "api": "https://lovedan.net/api.php/provide/vod",
         "searchable": 1, "quickSearch": 1, "changeable": 1, "timeout": 30,
         "categories": OLD_DRAMA_CATS,
@@ -2313,7 +2313,7 @@ CLEAN_SITES = [
     # 用户已报 jar 加载失败；路线 A/B 都只保留 type:1 直连）。
     # ---- 直连主力：categories 白名单挡成人 ----
     {
-        "key": "clean_bfzy", "name": "暴风", "type": 1,
+        "key": "clean_bfzy", "name": "在线·暴风", "type": 1,
         "api": "https://bfzyapi.com/api.php/provide/vod",
         "searchable": 1, "quickSearch": 1, "changeable": 1, "filterable": 1,
         "categories": ["电影片","动作片","喜剧片","恐怖片","科幻片","爱情片","剧情片",
@@ -2324,7 +2324,7 @@ CLEAN_SITES = [
                        "体育赛事","足球","篮球","网球","斯诺克"],
     },
     {
-        "key": "clean_360", "name": "360资源", "type": 1,
+        "key": "clean_360", "name": "在线·360", "type": 1,
         "api": "https://caiji.360zy.com/api.php/provide/vod",
         "searchable": 1, "quickSearch": 1, "changeable": 1, "filterable": 1,
         "categories": ["电影","连续剧","综艺","动漫","动作片","喜剧片","爱情片",
@@ -2335,7 +2335,7 @@ CLEAN_SITES = [
                        "欧美综艺","国产动漫","欧美动漫","日韩动漫","足球"],
     },
     {
-        "key": "clean_feifan", "name": "非凡", "type": 1,
+        "key": "clean_feifan", "name": "在线·非凡", "type": 1,
         "api": "http://ffzy.tv/api.php/provide/vod/",
         "searchable": 1, "quickSearch": 1, "changeable": 1, "filterable": 1,
         "categories": ["电影片","连续剧","综艺片","动漫片","动作片","喜剧片","爱情片",
@@ -2345,7 +2345,7 @@ CLEAN_SITES = [
                        "欧美动漫","港台动漫","海外动漫","短剧"],
     },
     {
-        "key": "clean_dytt", "name": "电影天堂", "type": 1,
+        "key": "clean_dytt", "name": "在线·电影天堂", "type": 1,
         "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
         "searchable": 1, "quickSearch": 1, "changeable": 1, "filterable": 1,
         "categories": ["电影片","连续剧","综艺片","动漫片","动作片","喜剧片","爱情片",
@@ -2355,7 +2355,7 @@ CLEAN_SITES = [
                        "欧美动漫","港台动漫","海外动漫","短剧","动画片"],
     },
     {
-        "key": "clean_lzi", "name": "量子", "type": 1,
+        "key": "clean_lzi", "name": "在线·量子", "type": 1,
         "api": "https://cj.lziapi.com/api.php/provide/vod",
         "searchable": 1, "quickSearch": 1, "changeable": 1, "filterable": 1,
         "categories": ["电影片","连续剧","综艺片","动漫片","动作片","喜剧片","爱情片",
@@ -2566,35 +2566,35 @@ def _emit_clean(site_root, templates):
     # 因此恢复用户唯一能看到的高清平铺源"新6V·磁力"，删掉两个 drpy 空壳站。
     _EXTRA_DIRECT = [
         # 【★★4K原盘·2160P】dygang.net 4K区，真2160p原盘磁力（本地标题匹配）
-        {"key":"dg_4k","name":"★★4K原盘·2160P","type":1,
+        {"key":"dg_4k","name":"4K原盘","type":1,
          "api":"https://hdsearch-pages.pages.dev/line-dg4k?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0},
         # 【★★1080P蓝光原盘】dygang.net 1080p区
-        {"key":"dg_1080","name":"★★1080P蓝光原盘","type":1,
+        {"key":"dg_1080","name":"1080P蓝光原盘","type":1,
          "api":"https://hdsearch-pages.pages.dev/line-dg1080?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0},
         # 【★★最新电影·原盘】dygang.net 最新电影区
-        {"key":"dg_ys","name":"★★最新电影·原盘","type":1,
+        {"key":"dg_ys","name":"最新电影原盘","type":1,
          "api":"https://hdsearch-pages.pages.dev/line-dgys?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0},
         # 【★新6V-4K磁力搜索】只搜 dyg7，返回 4K 2160P + 1080P 磁力
         # 实测搜"四渡"→1条，返回2个磁力（2160p/1080p）；用户客户端实测能播磁力 3840x1608/296Mbps
-        {"key":"dy_hd","name":"★新6V-4K磁力","type":1,
+        {"key":"dy_hd","name":"4K磁力·6V","type":1,
          "api":"https://hdsearch-pages.pages.dev/line-dy?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0,"timeout":30},
         # 【★找剧AI-1080P】只搜 zhaoju1，返回 m3u8 直链
         # 实测搜"凡人修仙传"→19条，详情取6条线路，1080x1916 / 2111-2521kbps
-        {"key":"zj_hd","name":"★找剧AI-1080P","type":1,
+        {"key":"zj_hd","name":"1080P在线·找剧","type":1,
          "api":"https://hdsearch-pages.pages.dev/line-zj?key=tvbox2026hd",
          "searchable":1,"quickSearch":1,"changeable":0,"timeout":30},
         # 恢复用户原本能看的高清平铺: 完整版第⑦条4kmg.json的原始配置
         # csp_SixVGuard + jg4k.jar（不是csp_Xb6v/custom_spider.jar，那套平铺是空的）
-        {"key":"mg_6v","name":"⓪新6V·磁力4K","type":3,"api":"csp_SixVGuard",
+        {"key":"mg_6v","name":"4K磁力·6V平铺","type":3,"api":"csp_SixVGuard",
          "ext":"https://www.xb6v.com/","searchable":0,"quickSearch":0,"changeable":0},
         # 醉影1080P：真实分片ffprobe实测2560kbps/1920x1080，在线流可直接播。
         # 用户要求恢复为纯平铺源(search=0)：按片名搜索返回固定片单不精确，
         # 所以只做浏览，不做搜索；精确搜索交给下面的低码率源。
-        {"key":"zuid_hd","name":"⓪醉影1080P","type":1,
+        {"key":"zuid_hd","name":"1080P在线·醉影","type":1,
          "api":"https://api.zuidapi.com/api.php/provide/vod",
          "searchable":0,"quickSearch":0,"changeable":0,"categories":HD_SAFE_CATS},
         # 2026-11-26 关键修复：先实测"真搜索"判据(两个不同关键词返回是否匹配)，
@@ -2604,16 +2604,16 @@ def _emit_clean(site_root, templates):
         # 2026-11-27 移除猫眼(maoyan_hd)：实测其播放地址错配——
         # 片名/封面/演员是《凡人修仙传》(国产动漫)，但 m3u8 时长仅 24 秒（正常单集应为20分52秒），
         # 实际播放的是完全无关内容。已按用户要求从纯净版删除此源。
-        {"key":"mdzy_hd","name":"①漫督高清","type":1,
+        {"key":"mdzy_hd","name":"在线·漫督","type":1,
          "api":"https://www.mdzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,
          "categories":HD_SAFE_CATS},
-        {"key":"iqiyi_zy","name":"②爱奇艺720P","type":1,
+        {"key":"iqiyi_zy","name":"720P在线·爱奇艺","type":1,
          "api":"https://www.iqiyizyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,
          "categories":HD_SAFE_CATS},
-        {"key":"honniu_hd","name":"④红牛影视","type":1,
+        {"key":"honniu_hd","name":"在线·红牛","type":1,
          "api":"https://www.hongniuzy3.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,
          "categories":HD_SAFE_CATS},
-        {"key":"xigua_hd","name":"⑤西瓜影视","type":1,
+        {"key":"xigua_hd","name":"在线·西瓜","type":1,
          "api":"https://xiguazy.tv/api.php/provide/vod/","searchable":1,"quickSearch":1,"changeable":1,
          "categories":HD_SAFE_CATS},
     ]
