@@ -9,7 +9,7 @@
   "sites": [
     {
       "key": "dg_4k",
-      "name": "★★4K原盘·2160P",
+      "name": "4K原盘",
       "type": 1,
       "api": "https://hdsearch-pages.pages.dev/line-dg4k?key=tvbox2026hd",
       "searchable": 1,
@@ -69,7 +69,7 @@
     },
     {
       "key": "dg_1080",
-      "name": "★★1080P蓝光原盘",
+      "name": "1080P蓝光原盘",
       "type": 1,
       "api": "https://hdsearch-pages.pages.dev/line-dg1080?key=tvbox2026hd",
       "searchable": 1,
@@ -129,7 +129,7 @@
     },
     {
       "key": "dg_ys",
-      "name": "★★最新电影·原盘",
+      "name": "最新电影原盘",
       "type": 1,
       "api": "https://hdsearch-pages.pages.dev/line-dgys?key=tvbox2026hd",
       "searchable": 1,
@@ -189,7 +189,7 @@
     },
     {
       "key": "dy_hd",
-      "name": "★新6V-4K磁力",
+      "name": "4K磁力·6V",
       "type": 1,
       "api": "https://hdsearch-pages.pages.dev/line-dy?key=tvbox2026hd",
       "searchable": 1,
@@ -249,7 +249,7 @@
     },
     {
       "key": "zj_hd",
-      "name": "★找剧AI-1080P",
+      "name": "1080P在线·找剧",
       "type": 1,
       "api": "https://hdsearch-pages.pages.dev/line-zj?key=tvbox2026hd",
       "searchable": 1,
@@ -309,7 +309,7 @@
     },
     {
       "key": "mg_6v",
-      "name": "⓪新6V·磁力4K",
+      "name": "4K磁力·6V平铺",
       "type": 3,
       "api": "csp_SixVGuard",
       "ext": "https://www.xb6v.com/",
@@ -370,7 +370,7 @@
     },
     {
       "key": "zuid_hd",
-      "name": "⓪醉影1080P",
+      "name": "1080P在线·醉影",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod",
       "searchable": 0,
@@ -426,7 +426,7 @@
     },
     {
       "key": "mdzy_hd",
-      "name": "①漫督高清",
+      "name": "在线·漫督",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "searchable": 1,
@@ -482,7 +482,7 @@
     },
     {
       "key": "iqiyi_zy",
-      "name": "②爱奇艺720P",
+      "name": "720P在线·爱奇艺",
       "type": 1,
       "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
@@ -538,7 +538,7 @@
     },
     {
       "key": "honniu_hd",
-      "name": "④红牛影视",
+      "name": "在线·红牛",
       "type": 1,
       "api": "https://www.hongniuzy3.com/api.php/provide/vod",
       "searchable": 1,
@@ -594,7 +594,7 @@
     },
     {
       "key": "xigua_hd",
-      "name": "⑤西瓜影视",
+      "name": "在线·西瓜",
       "type": 1,
       "api": "https://xiguazy.tv/api.php/provide/vod/",
       "searchable": 1,
@@ -650,7 +650,7 @@
     },
     {
       "key": "clean_old",
-      "name": "老剧专线",
+      "name": "在线·老剧",
       "type": 1,
       "api": "https://lovedan.net/api.php/provide/vod",
       "searchable": 1,
@@ -687,7 +687,7 @@
     },
     {
       "key": "clean_360",
-      "name": "360资源",
+      "name": "在线·360",
       "type": 1,
       "api": "https://caiji.360zy.com/api.php/provide/vod",
       "searchable": 1,
@@ -736,7 +736,7 @@
     },
     {
       "key": "clean_dzzy",
-      "name": "大众资源",
+      "name": "在线·大众",
       "type": 1,
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
       "searchable": 1,
@@ -765,7 +765,7 @@
     },
     {
       "key": "clean_bfzy",
-      "name": "暴风",
+      "name": "在线·暴风",
       "type": 1,
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "searchable": 1,
@@ -815,7 +815,7 @@
     },
     {
       "key": "clean_feifan",
-      "name": "非凡",
+      "name": "在线·非凡",
       "type": 1,
       "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
@@ -857,7 +857,7 @@
     },
     {
       "key": "clean_dytt",
-      "name": "电影天堂",
+      "name": "在线·电影天堂",
       "type": 1,
       "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
       "searchable": 1,
@@ -897,7 +897,7 @@
     },
     {
       "key": "clean_lzi",
-      "name": "量子",
+      "name": "在线·量子",
       "type": 1,
       "api": "https://cj.lziapi.com/api.php/provide/vod",
       "searchable": 1,
