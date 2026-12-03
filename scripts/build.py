@@ -2594,7 +2594,7 @@ def _emit_clean(site_root, templates):
         # 恢复用户原本能看的高清平铺: 完整版第⑦条4kmg.json的原始配置
         # csp_SixVGuard + jg4k.jar（不是csp_Xb6v/custom_spider.jar，那套平铺是空的）
         {"key":"mg_6v","name":"新6V·磁力","type":3,"api":"csp_SixVGuard",
-         "ext":"https://www.xb6v.com/","searchable":1,"quickSearch":1,"changeable":1,"timeout":3},
+         "ext":"https://www.dygang.net/","searchable":1,"quickSearch":1,"changeable":1,"timeout":3},
         # 醉影1080P：真实分片ffprobe实测2560kbps/1920x1080，在线流可直接播。
         # 用户要求恢复为纯平铺源(search=0)：按片名搜索返回固定片单不精确，
         # 所以只做浏览，不做搜索；精确搜索交给下面的低码率源。
