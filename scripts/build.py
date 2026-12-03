@@ -1447,7 +1447,7 @@ def main():
     # 第6条：单站专线。flags=[] 是硬要求，ijk/parses/doh 与 c1 一致。
     # 手动站不做自动剔除：构建环境可能 DNS 污染导致误杀好站（实测本机
     # 会把正常的高清精选判死）。站点保留，由 MAINTAIN.md 人工核实流程处理。
-    _manual_sites = [dict(BANANA_SITE), dict(EXTRA_SITE)]
+    _manual_sites = [dict(EXTRA_SITE)]
     banana_cfg = dict(COMMON_CFG, sites=_manual_sites)
     templates["banana.json"] = json.dumps(banana_cfg, ensure_ascii=False, indent=2)
 
@@ -1788,7 +1788,7 @@ EXTRA_SITE = {
     "key": "highquality", "name": "高清精选", "type": 1,
     "api": "http://slapibf.com/api.php/provide/vod",
     "searchable": 1, "quickSearch": 1, "changeable": 1, "timeout": 30,
-    "categories": ["精品推荐", "亚洲无码", "中文字幕", "巨乳美乳", "人妻熟女", "欧美精品", "日本精品", "Cosplay", "台湾辣妹", "韩国御姐", "唯美港姐", "东南亚AV", "古装扮演", "女优系列", "风情旗袍", "瑜伽裤", "闷骚护士", "过膝袜", "传媒出品", "恋腿狂魔"],
+    "categories": ["精品推荐", "国产色情", "主播直播", "亚洲无码", "亚洲有码", "中文字幕", "巨乳美乳", "人妻熟女", "强奸乱伦", "欧美精品", "萝莉少女", "伦理三级", "成人动漫", "自拍偷拍", "制服丝袜", "口交颜射", "日本精品", "Cosplay", "素人自拍", "台湾辣妹", "韩国御姐", "唯美港姐", "东南亚AV", "欺辱凌辱", "剧情介绍", "多人多P", "91探花", "网红流出", "野外露出", "古装扮演", "女优系列", "可爱学生", "风情旗袍", "兽耳系列", "瑜伽裤", "闷骚护士", "过膝袜", "网曝门", "传媒出品", "女同性恋", "男同性恋", "恋腿狂魔"],
 }
 OLD_DRAMA_SITE = {
     "key": "olddrama", "name": "老剧专线", "type": 1,
