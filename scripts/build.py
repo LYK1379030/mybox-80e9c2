@@ -2595,16 +2595,16 @@ def _emit_clean(site_root, templates):
         # csp_SixVGuard + jg4k.jar（不是csp_Xb6v/custom_spider.jar，那套平铺是空的）
         # ==== 独立4K线路（2026-12-04 新增，全部基于 jg4k.jar 现有类）====
         {"key":"k4_seedhub","name":"4K磁力·种子","type":3,"api":"csp_SeedhubGuard",
-         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
+         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","动画电影","足球","篮球","预告片"]},
         {"key":"k4_wogg","name":"4K磁力·玩偶","type":3,"api":"csp_WoGGGuard",
          "ext":{"Cloud-drive":"tvfan/Cloud-drive.txt"},
-         "searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":30},
+         "searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","动画电影","足球","篮球","预告片"]},
         {"key":"k4_libvio","name":"4K在线·立播","type":3,"api":"csp_LibvioGuard",
          "ext":{"Cloud-drive":"tvfan/Cloud-drive.txt","siteUrl":"https://www.libvio.pw/","from":"4k|auto"},
-         "searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":30},
+         "searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","动画电影","足球","篮球","预告片"]},
         {"key":"k4_auete","name":"4K在线·奥特","type":3,"api":"csp_AueteGuard",
          "ext":"https://auete.com/",
-         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
+         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","动画电影","足球","篮球","预告片"]},
         {"key":"mg_6v","name":"新6V·磁力","type":3,"api":"csp_SixVGuard",
          "ext":"https://www.xb6v.com/","searchable":1,"quickSearch":1,"changeable":1,"timeout":3},
         # 醉影1080P：真实分片ffprobe实测2560kbps/1920x1080，在线流可直接播。
