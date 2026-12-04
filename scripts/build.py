@@ -1341,7 +1341,7 @@ def main():
 
     names = {u["id"]: u["name"] for u in UPSTREAMS}
     # 统一编号 1-5 + 互不重复的用途词，电视上一眼分辨
-    names.update({"c1": "① 主用·点开即播", "c2": "② 备用·更多线路"})
+    names.update({"c1": "① 主用·直连即播", "c2": "② 备用·多线扩充"})
     # 路线 B（零 jar / 零 patch / 纯配置）：预生成「年代变体」静态子仓。
     # 壳只从 ac=list 响应顶层读 filters（ng0.smali L2157-2388），Pages 纯静态
     # 无法改写响应，故 GridFilterDialog 四排面板不会出现；这里退化为
@@ -1363,18 +1363,18 @@ def main():
         pass  # 不再产出双?参数的年代变体线
     entries = [{"name": "%s（%d源）" % (names.get(u, u), n),
                 "url": SELF + "/" + u + ".json"} for u, n in built]
-    entries.append({"name": "③ 免授权·点开即播（%d源）" % len(hd_sites),
+    entries.append({"name": "③ 免授权·直连即播（%d源）" % len(hd_sites),
                     "url": SELF + "/4k.json"})
     # 恢复原第 4 条路线「打开就能看」（fs4k3.json），
     # 取代会让客户端双 ? 拼参数而连接失败的年代变体线。
     if os.path.isfile(os.path.join(ROOT, "scripts", "fs4k3.json")) or True:
-        entries.append({"name": "④ 老线备份（10源）",
+        entries.append({"name": "④ 老线备份·备用（10源）",
                         "url": SELF + "/fs4k3.json"})
-    entries.append({"name": "⑤ 扩展资源（5源）",
+    entries.append({"name": "⑤ 扩展·全类采集（5源）",
                         "url": SELF + "/adult.json"})
-    entries.append({"name": "⑥ 香蕉资源",
+    entries.append({"name": "⑥ 高清精选·成人",
                         "url": SELF + "/banana.json"})
-    entries.append({"name": "⑦ 4K磁力直链（%d源·非采集站）" % len(K4MG_SITES),
+    entries.append({"name": "⑦ 4K磁力·插件直链（%d源）" % len(K4MG_SITES),
                         "url": SELF + "/4kmg.json"})
     # ⑦ 暂不上线：ext 已修正为字符串，但仍需先在真机验证 jar 可用。
     # 恢复时取消下一行注释即可。
