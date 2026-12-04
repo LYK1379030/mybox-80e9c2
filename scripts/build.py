@@ -1372,7 +1372,7 @@ def main():
                         "url": SELF + "/fs4k3.json"})
     entries.append({"name": "⑤ 扩展·全类采集（5源）",
                         "url": SELF + "/adult.json"})
-    entries.append({"name": "⑥ 高清精选·成人",
+    entries.append({"name": "⑥ X资源",
                         "url": SELF + "/banana.json"})
     entries.append({"name": "⑦ 4K磁力·插件直链（%d源）" % len(K4MG_SITES),
                         "url": SELF + "/4kmg.json"})
