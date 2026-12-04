@@ -943,6 +943,57 @@
         "AI漫剧"
       ],
       "timeout": 15
+    },
+    {
+      "key": "k4_seedhub",
+      "name": "4K磁力·种子",
+      "type": 3,
+      "api": "csp_SeedhubGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "k4_wogg",
+      "name": "4K磁力·玩偶",
+      "type": 3,
+      "api": "csp_WoGGGuard",
+      "ext": {
+        "Cloud-drive": "tvfan/Cloud-drive.txt"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "k4_libvio",
+      "name": "4K在线·立播",
+      "type": 3,
+      "api": "csp_LibvioGuard",
+      "ext": {
+        "Cloud-drive": "tvfan/Cloud-drive.txt",
+        "siteUrl": "https://www.libvio.pw/",
+        "from": "4k|auto"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "k4_auete",
+      "name": "4K在线·奥特",
+      "type": 3,
+      "api": "csp_AueteGuard",
+      "ext": "https://auete.com/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
     }
   ],
   "lives": [],
