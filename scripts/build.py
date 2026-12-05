@@ -2674,6 +2674,35 @@ def _emit_clean(site_root, templates):
             _s["timeout"] = 30          # 高清/磁力/平铺源：对齐行业 30s
         else:
             _s["timeout"] = 15          # 普通采集站：15s（别人普遍30s，够用）
+    # 【纯净版统一命名】只改显示名，不动 key/api/搜索逻辑。
+    # 语法：来源/协议 + 内容域 + 画质/能力；保证单看名字能判断“怎么播、搜不搜、几K”。
+    _NAME_MAP = {
+        "dg_4k": "磁力原盘·纯4K",
+        "dg_1080": "磁力原盘·纯1080P",
+        "dg_ys": "磁力原盘·电影4K+1080",
+        "dy_hd": "磁力影视·综合4K+1080",
+        "zj_hd": "在线聚合·找剧1080P",
+        "k4_seedhub": "磁力电影·纯4K",
+        "k4_wogg": "磁力影视·纯4K",
+        "k4_libvio": "磁力电影·4K+1080备用",
+        "k4_auete": "磁力影视·4K+1080备用",
+        "mg_6v": "客户端插件·6V外部",
+        "zuid_hd": "在线浏览·醉影1080P",
+        "mdzy_hd": "在线采集·漫督",
+        "iqiyi_zy": "在线采集·爱奇艺720P",
+        "honniu_hd": "在线采集·红牛",
+        "xigua_hd": "在线采集·西瓜",
+        "clean_dzzy": "在线采集·大众",
+        "clean_old": "在线采集·老剧",
+        "clean_bfzy": "在线采集·暴风",
+        "clean_360": "在线采集·360",
+        "clean_feifan": "在线采集·非凡",
+        "clean_dytt": "在线采集·电影天堂",
+        "clean_lzi": "在线采集·量子",
+    }
+    for _s in sites:
+        if _s.get("key") in _NAME_MAP:
+            _s["name"] = _NAME_MAP[_s["key"]]
     cfg = {
         "wallpaper": WALLPAPER,
         "sites": sites,
