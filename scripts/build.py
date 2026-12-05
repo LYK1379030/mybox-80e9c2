@@ -2593,18 +2593,22 @@ def _emit_clean(site_root, templates):
          "searchable":1,"quickSearch":1,"changeable":0,"timeout":30},
         # 恢复用户原本能看的高清平铺: 完整版第⑦条4kmg.json的原始配置
         # csp_SixVGuard + jg4k.jar（不是csp_Xb6v/custom_spider.jar，那套平铺是空的）
-        # ==== 独立4K线路（2026-12-04 新增，全部基于 jg4k.jar 现有类）====
-        {"key":"k4_seedhub","name":"4K磁力·种子","type":3,"api":"csp_SeedhubGuard",
-         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","足球","篮球","预告片"]},
-        {"key":"k4_wogg","name":"4K磁力·玩偶","type":3,"api":"csp_WoGGGuard",
-         "ext":{"Cloud-drive":"tvfan/Cloud-drive.txt"},
-         "searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","足球","篮球","预告片"]},
-        {"key":"k4_libvio","name":"4K在线·立播","type":3,"api":"csp_LibvioGuard",
-         "ext":{"Cloud-drive":"tvfan/Cloud-drive.txt","siteUrl":"https://www.libvio.pw/","from":"4k|auto"},
-         "searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","足球","篮球","预告片"]},
-        {"key":"k4_auete","name":"4K在线·奥特","type":3,"api":"csp_AueteGuard",
-         "ext":"https://auete.com/",
-         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","足球","篮球","预告片"]},
+        # ==== 独立4K线路（2026-12-05 修复）====
+        # 原 csp_SeedhubGuard / csp_WoGGGuard / csp_LibvioGuard / csp_AueteGuard 是 type=3 插件：
+        # 客户端实测 csp 不参与搜索，且 3 个源站已 403/停服。改成 4 个 type=1 服务端入口，
+        # 搜索走 dyg7 / dygang，详情只出 4K 磁力，才能真正搜到并播放。
+        {"key":"k4_seedhub","name":"4K磁力·种子","type":1,
+         "api":"https://hdsearch-pages.pages.dev/line-dgys?key=tvbox2026hd&quality=4k",
+         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
+        {"key":"k4_wogg","name":"4K磁力·玩偶","type":1,
+         "api":"https://hdsearch-pages.pages.dev/line-dy?key=tvbox2026hd&quality=4k",
+         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
+        {"key":"k4_libvio","name":"4K磁力·立播","type":1,
+         "api":"https://hdsearch-pages.pages.dev/line-dgys?key=tvbox2026hd",
+         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
+        {"key":"k4_auete","name":"4K磁力·奥特","type":1,
+         "api":"https://hdsearch-pages.pages.dev/line-dy?key=tvbox2026hd",
+         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
         {"key":"mg_6v","name":"新6V·磁力","type":3,"api":"csp_SixVGuard",
          "ext":"https://www.xb6v.com/","searchable":1,"quickSearch":1,"changeable":1,"timeout":3},
         # 醉影1080P：真实分片ffprobe实测2560kbps/1920x1080，在线流可直接播。
