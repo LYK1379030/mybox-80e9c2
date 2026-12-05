@@ -984,7 +984,8 @@
         "足球",
         "篮球",
         "预告片"
-      ]
+      ],
+      "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5"
     },
     {
       "key": "k4_wogg",
@@ -992,7 +993,10 @@
       "type": 3,
       "api": "csp_WoGGGuard",
       "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
+        "Cloud-drive": "tvfan/Cloud-drive.txt",
+        "from": "4k|auto",
+        "siteUrl": "https://www.wogg.net/",
+        "danMu": "弹"
       },
       "searchable": 1,
       "quickSearch": 1,
