@@ -274,7 +274,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "https://www.xb6v.com/",
-      "timeout": 3
+      "timeout": 30
     },
     {
       "key": "mg_bt",
@@ -285,7 +285,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "",
-      "timeout": 3
+      "timeout": 30
     },
     {
       "key": "mg_bili",
@@ -296,7 +296,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@main/jar/hj.txt",
-      "timeout": 3
+      "timeout": 30
     }
   ]
 }
