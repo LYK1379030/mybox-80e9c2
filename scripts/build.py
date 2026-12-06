@@ -1715,15 +1715,17 @@ def _emit(templates, live_texts, report, ch, empty_ok=False):
 K4MG_SPIDER = (PAGES_ROOT + "/jar/jg4k.jar;md5;"
                "1d7a5147033044a81f91d5f4a510f9ed")
 K4MG_SITES = [
+    # 平铺源需要抓详情页并解析磁力，15秒不够（会被 build.py 补默认值）。
+    # 显式写死 30，与纯净版磁力源一致。
     {"key": "mg_6v", "name": "新6V·磁力", "type": 3,
      "api": "csp_SixVGuard", "searchable": 1, "quickSearch": 1,
-     "changeable": 1, "ext": "https://www.xb6v.com/"},
+     "changeable": 1, "ext": "https://www.xb6v.com/", "timeout": 30},
     {"key": "mg_bt", "name": "比特·秒播", "type": 3,
      "api": "csp_BttwooGuard", "searchable": 1, "quickSearch": 1,
-     "changeable": 1, "ext": ""},
+     "changeable": 1, "ext": "", "timeout": 30},
     {"key": "mg_bili", "name": "哔哔·合集", "type": 3,
      "api": "csp_BiliGuard", "searchable": 1, "quickSearch": 1,
-     "changeable": 1, "ext": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@main/jar/hj.txt"},
+     "changeable": 1, "ext": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@main/jar/hj.txt", "timeout": 30},
 ]
 
 # 不设 categories 白名单（实测白名单会过滤影片列表，推荐翻页会空）。
@@ -2593,22 +2595,18 @@ def _emit_clean(site_root, templates):
          "searchable":1,"quickSearch":1,"changeable":0,"timeout":30},
         # 恢复用户原本能看的高清平铺: 完整版第⑦条4kmg.json的原始配置
         # csp_SixVGuard + jg4k.jar（不是csp_Xb6v/custom_spider.jar，那套平铺是空的）
-        # ==== 独立4K线路（2026-12-05 修复）====
-        # 原 csp_SeedhubGuard / csp_WoGGGuard / csp_LibvioGuard / csp_AueteGuard 是 type=3 插件：
-        # 客户端实测 csp 不参与搜索，且 3 个源站已 403/停服。改成 4 个 type=1 服务端入口，
-        # 搜索走 dyg7 / dygang，详情只出 4K 磁力，才能真正搜到并播放。
-        {"key":"k4_seedhub","name":"4K磁力·种子","type":1,
-         "api":"https://hdsearch-pages.pages.dev/line-dgys?key=tvbox2026hd&quality=4k",
-         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
-        {"key":"k4_wogg","name":"4K磁力·玩偶","type":1,
-         "api":"https://hdsearch-pages.pages.dev/line-dy?key=tvbox2026hd&quality=4k",
-         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
-        {"key":"k4_libvio","name":"4K磁力·立播","type":1,
-         "api":"https://hdsearch-pages.pages.dev/line-dgys?key=tvbox2026hd&quality=all",
-         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
-        {"key":"k4_auete","name":"4K磁力·奥特","type":1,
-         "api":"https://hdsearch-pages.pages.dev/line-dy?key=tvbox2026hd&quality=all",
-         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30},
+        # ==== 独立4K线路（2026-12-04 新增，全部基于 jg4k.jar 现有类）====
+        {"key":"k4_seedhub","name":"4K磁力·种子","type":3,"api":"csp_SeedhubGuard",
+         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","足球","篮球","预告片"]},
+        {"key":"k4_wogg","name":"4K磁力·玩偶","type":3,"api":"csp_WoGGGuard",
+         "ext":{"Cloud-drive":"tvfan/Cloud-drive.txt"},
+         "searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","足球","篮球","预告片"]},
+        {"key":"k4_libvio","name":"4K在线·立播","type":3,"api":"csp_LibvioGuard",
+         "ext":{"Cloud-drive":"tvfan/Cloud-drive.txt","siteUrl":"https://www.libvio.pw/","from":"4k|auto"},
+         "searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","足球","篮球","预告片"]},
+        {"key":"k4_auete","name":"4K在线·奥特","type":3,"api":"csp_AueteGuard",
+         "ext":"https://auete.com/",
+         "searchable":1,"quickSearch":1,"changeable":1,"timeout":30,"categories":["电影","电视剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","纪录片","动画片","国产剧","香港剧","韩国剧","日本剧","欧美剧","海外剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","港台动漫","足球","篮球","预告片"]},
         {"key":"mg_6v","name":"新6V·磁力","type":3,"api":"csp_SixVGuard",
          "ext":"https://www.xb6v.com/","searchable":1,"quickSearch":1,"changeable":1,"timeout":3},
         # 醉影1080P：真实分片ffprobe实测2560kbps/1920x1080，在线流可直接播。
@@ -2674,35 +2672,6 @@ def _emit_clean(site_root, templates):
             _s["timeout"] = 30          # 高清/磁力/平铺源：对齐行业 30s
         else:
             _s["timeout"] = 15          # 普通采集站：15s（别人普遍30s，够用）
-    # 【纯净版统一命名】只改显示名，不动 key/api/搜索逻辑。
-    # 语法：来源/协议 + 内容域 + 画质/能力；保证单看名字能判断“怎么播、搜不搜、几K”。
-    _NAME_MAP = {
-        "dg_4k": "原盘4K",
-        "dg_1080": "原盘1080",
-        "dg_ys": "原盘4K混",
-        "dy_hd": "影视4K混",
-        "zj_hd": "找剧1080",
-        "k4_seedhub": "电影4K",
-        "k4_wogg": "影视4K",
-        "k4_libvio": "电影4K混备",
-        "k4_auete": "影视4K混备",
-        "mg_6v": "6V插件",
-        "zuid_hd": "醉影1080",
-        "mdzy_hd": "漫督在线",
-        "iqiyi_zy": "爱奇艺720",
-        "honniu_hd": "红牛在线",
-        "xigua_hd": "西瓜在线",
-        "clean_dzzy": "大众在线",
-        "clean_old": "老剧在线",
-        "clean_bfzy": "暴风在线",
-        "clean_360": "360在线",
-        "clean_feifan": "非凡在线",
-        "clean_dytt": "天堂在线",
-        "clean_lzi": "量子在线",
-    }
-    for _s in sites:
-        if _s.get("key") in _NAME_MAP:
-            _s["name"] = _NAME_MAP[_s["key"]]
     cfg = {
         "wallpaper": WALLPAPER,
         "sites": sites,
