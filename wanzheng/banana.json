@@ -313,7 +313,7 @@
       "key": "highquality",
       "name": "高清精选",
       "type": 1,
-      "api": "http://slapibf.com/api.php/provide/vod",
+      "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
