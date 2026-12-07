@@ -53,7 +53,7 @@
     {
       "key": "bf",
       "name": "暴风·大库",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
@@ -102,7 +102,7 @@
     {
       "key": "dytt",
       "name": "电影天堂",
-      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
@@ -142,7 +142,7 @@
       "key": "索尼",
       "name": "索尼 ",
       "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod",
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
       "searchable": 1,
       "changeable": 1,
       "timeout": 3,
@@ -187,7 +187,7 @@
     {
       "key": "olddrama",
       "name": "老剧资源",
-      "api": "https://lovedan.net/api.php/provide/vod",
+      "api": "https://sdzyapi.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
@@ -269,7 +269,7 @@
     {
       "key": "sb",
       "name": "速播资源",
-      "api": "https://subocaiji.com/api.php/provide/vod",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
@@ -309,7 +309,7 @@
     {
       "key": "lzi",
       "name": "量子·备用",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "api": "https://lzizy1.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
