@@ -415,7 +415,7 @@
       "key": "az_360",
       "name": "360·全类",
       "type": 1,
-      "api": "https://caiji.360zy.com/api.php/provide/vod",
+      "api": "https://jszyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
