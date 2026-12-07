@@ -5,7 +5,7 @@
     {
       "key": "olddrama",
       "name": "【直连】老剧资源",
-      "api": "https://lovedan.net/api.php/provide/vod",
+      "api": "https://sdzyapi.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
@@ -97,7 +97,7 @@
     {
       "key": "dytt",
       "name": "【直连】电影天堂",
-      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
@@ -107,7 +107,7 @@
     {
       "key": "bf",
       "name": "【直连】暴风·大库",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
@@ -117,7 +117,7 @@
     {
       "key": "lzi",
       "name": "【直连】量子·备用",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "api": "https://lzizy1.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
@@ -137,7 +137,7 @@
     {
       "key": "sb",
       "name": "【直连】速播资源",
-      "api": "https://subocaiji.com/api.php/provide/vod",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "changeable": 1,
