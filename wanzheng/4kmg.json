@@ -231,12 +231,25 @@
       "name": "海外看",
       "hosts": [
         "haiwaikan"
+      ],
+      "regex": [
+        "#EXTINF:8\\.16,",
+        "#EXTINF:8\\.1748,",
+        "#EXTINF:10\\.0099,",
+        "#EXTINF:10\\.3333,",
+        "#EXTINF:10\\.85,",
+        "#EXTINF:12\\.33,",
+        "#EXTINF:16\\.0599,"
       ]
     },
     {
       "name": "索尼",
       "hosts": [
-        "suoni"
+        "suonizy"
+      ],
+      "regex": [
+        "#EXTINF:15\\.1666,",
+        "#EXTINF:15\\.2666,"
       ]
     },
     {
@@ -254,13 +267,22 @@
     {
       "name": "量子",
       "hosts": [
-        "lzi"
+        "vip.lz",
+        "hd.lz",
+        "v.cdnlz"
+      ],
+      "regex": [
+        "#EXTINF:18\\.5333,"
       ]
     },
     {
       "name": "非凡",
       "hosts": [
-        "ffzy"
+        "vip.ffzy",
+        "hd.ffzy"
+      ],
+      "regex": [
+        "#EXTINF:25\\.1,"
       ]
     }
   ],
