@@ -10,7 +10,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "连续剧",
@@ -73,7 +73,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影片",
         "连续剧",
@@ -117,7 +117,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影片",
         "连续剧",
@@ -160,7 +160,7 @@
       "api": "https://suonizy.com/api.php/provide/vod",
       "searchable": 1,
       "changeable": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "电视剧",
@@ -233,7 +233,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "电视剧",
@@ -315,7 +315,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "电视剧",
@@ -386,7 +386,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "电视剧",
@@ -456,7 +456,7 @@
       "api": "https://api.wujinapi.me/api.php/provide/vod",
       "searchable": 1,
       "changeable": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "连续剧",
@@ -531,7 +531,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "连续剧",
@@ -606,7 +606,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "连续剧",
@@ -681,7 +681,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"categories\":\"短剧#沙雕动画#沙雕穿越#沙雕\",\"cookie\":\"\"}",
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "JustLive",
@@ -690,7 +690,7 @@
       "api": "csp_JustLive",
       "searchable": 1,
       "changeable": 0,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "哔哩",
@@ -704,7 +704,7 @@
         "ratio": 1.433
       },
       "ext": "{\"json\":\"https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/bili.json\",\"type\":\"帕梅拉#太极拳#广场舞#演唱会\",\"cookie\":\"\"}",
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "商店",
@@ -714,7 +714,7 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/market.json",
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "巴士",
@@ -723,7 +723,7 @@
       "api": "csp_Dm84",
       "searchable": 1,
       "changeable": 1,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "找資源",
@@ -733,7 +733,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": "影視天下第一$$$test2$$$test2",
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "push_agent",
@@ -742,7 +742,7 @@
       "api": "csp_Push",
       "searchable": 0,
       "changeable": 0,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "新6V",
@@ -751,7 +751,7 @@
       "api": "csp_Xb6v",
       "searchable": 1,
       "changeable": 0,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "星星",
@@ -760,7 +760,7 @@
       "api": "csp_Star",
       "searchable": 1,
       "changeable": 1,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "本地",
@@ -769,7 +769,7 @@
       "api": "csp_Local",
       "searchable": 0,
       "changeable": 0,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "獨播",
@@ -779,7 +779,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/duboku.json",
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "異界",
@@ -788,7 +788,7 @@
       "api": "csp_Ysj",
       "searchable": 1,
       "changeable": 1,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "看球",
@@ -800,7 +800,7 @@
       "style": {
         "type": "list"
       },
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "豆瓣",
@@ -810,7 +810,7 @@
       "searchable": 0,
       "changeable": 1,
       "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/douban.json",
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "賤賤",
@@ -820,7 +820,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/jianpian.json",
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "酷狗",
@@ -829,7 +829,7 @@
       "api": "csp_Kugou",
       "searchable": 0,
       "changeable": 0,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "v8_xgzy",
@@ -885,7 +885,8 @@
         "足球",
         "篮球"
       ],
-      "order": 1
+      "order": 1,
+      "timeout": 20
     },
     {
       "key": "v8_zuid",
@@ -957,7 +958,8 @@
         "科普学习",
         "漫剧"
       ],
-      "order": 2
+      "order": 2,
+      "timeout": 20
     },
     {
       "key": "v8_suoni",
@@ -1031,7 +1033,8 @@
         "漫剧",
         "儿童儿歌"
       ],
-      "order": 3
+      "order": 3,
+      "timeout": 20
     }
   ],
   "lives": [
@@ -1162,7 +1165,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     },
@@ -1227,7 +1230,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     }
