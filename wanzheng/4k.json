@@ -10,7 +10,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "电视剧",
@@ -92,7 +92,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "连续剧",
@@ -167,7 +167,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影片",
         "连续剧",
@@ -211,7 +211,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影片",
         "连续剧",
@@ -255,7 +255,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "电视剧",
@@ -326,7 +326,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "连续剧",
@@ -389,7 +389,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "电视剧",
@@ -460,7 +460,7 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
-      "timeout": 3,
+      "timeout": 20,
       "categories": [
         "电影",
         "连续剧",
@@ -535,7 +535,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"categories\":\"短剧#沙雕动画#沙雕穿越#沙雕\",\"cookie\":\"\"}",
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "csp_CandyMuj_duanju",
@@ -545,7 +545,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "drpy_js_360影视",
@@ -553,7 +553,7 @@
       "type": 3,
       "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
       "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/360%E5%BD%B1%E8%A7%86.js",
-      "timeout": 3
+      "timeout": 20
     }
   ],
   "lives": [
@@ -684,7 +684,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     },
@@ -749,7 +749,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     }
