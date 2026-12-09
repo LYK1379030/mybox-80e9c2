@@ -319,6 +319,18 @@
       "changeable": 1,
       "ext": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@main/jar/hj.txt",
       "timeout": 30
+    },
+    {
+      "key": "mg_wogg",
+      "name": "4K·玩偶(真可用)",
+      "type": 3,
+      "api": "csp_Wogg",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 0,
+      "timeout": 20,
+      "ext": ""
     }
   ]
 }
