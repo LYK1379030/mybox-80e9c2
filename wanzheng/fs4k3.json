@@ -136,7 +136,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     },
@@ -201,7 +201,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     }
@@ -338,7 +338,7 @@
         "漫剧",
         "儿童儿歌"
       ],
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "fs_bf",
@@ -382,7 +382,7 @@
         "短剧",
         "动画片"
       ],
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "fs_ff",
@@ -457,7 +457,7 @@
         "漫剧",
         "儿童儿歌"
       ],
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "fs_dytt",
@@ -501,7 +501,7 @@
         "短剧",
         "动画片"
       ],
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "fs_360",
@@ -564,7 +564,7 @@
         "女频恋爱",
         "成长逆袭"
       ],
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "fs_lzi",
@@ -635,7 +635,7 @@
         "擦边短剧",
         "漫剧"
       ],
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "fs_sb",
@@ -706,7 +706,7 @@
         "科普学习",
         "漫剧"
       ],
-      "timeout": 3
+      "timeout": 20
     },
     {
       "key": "fs_suoni",
@@ -779,7 +779,7 @@
         "漫剧",
         "儿童儿歌"
       ],
-      "timeout": 3
+      "timeout": 20
     }
   ]
 }
