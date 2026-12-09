@@ -1,32 +1,32 @@
 {
   "urls": [
     {
-      "name": "① 主用·29源（含伦理11531部）",
-      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@20663c39367c56c8748bd44cfd7cd96847a111b0/wanzheng/c1.json"
+      "name": "1 main 29src",
+      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@27ab5c5ca41b89e33e795b336b010a19b2aed7df/wanzheng/c1.json"
     },
     {
-      "name": "② 备用·多线",
-      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@20663c39367c56c8748bd44cfd7cd96847a111b0/wanzheng/c2.json"
+      "name": "2 backup multi",
+      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@27ab5c5ca41b89e33e795b336b010a19b2aed7df/wanzheng/c2.json"
     },
     {
-      "name": "③ 免授权·直连",
-      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@20663c39367c56c8748bd44cfd7cd96847a111b0/wanzheng/4k.json"
+      "name": "3 no-auth direct",
+      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@27ab5c5ca41b89e33e795b336b010a19b2aed7df/wanzheng/4k.json"
     },
     {
-      "name": "④ 老线备份",
-      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@20663c39367c56c8748bd44cfd7cd96847a111b0/wanzheng/fs4k3.json"
+      "name": "4 legacy backup",
+      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@27ab5c5ca41b89e33e795b336b010a19b2aed7df/wanzheng/fs4k3.json"
     },
     {
-      "name": "⑤ 扩展·福利分类",
-      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@20663c39367c56c8748bd44cfd7cd96847a111b0/wanzheng/adult.json"
+      "name": "5 ext welfare",
+      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@27ab5c5ca41b89e33e795b336b010a19b2aed7df/wanzheng/adult.json"
     },
     {
-      "name": "⑥ 成人专线",
-      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@20663c39367c56c8748bd44cfd7cd96847a111b0/wanzheng/banana.json"
+      "name": "6 adult line",
+      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@27ab5c5ca41b89e33e795b336b010a19b2aed7df/wanzheng/banana.json"
     },
     {
-      "name": "⑦ 4K磁力直链",
-      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@20663c39367c56c8748bd44cfd7cd96847a111b0/wanzheng/4kmg.json"
+      "name": "7 4K magnet",
+      "url": "https://cdn.jsdelivr.net/gh/LYK1379030/mybox-80e9c2@27ab5c5ca41b89e33e795b336b010a19b2aed7df/wanzheng/4kmg.json"
     }
   ]
 }
