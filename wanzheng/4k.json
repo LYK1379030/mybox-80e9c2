@@ -554,6 +554,30 @@
       "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
       "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/360%E5%BD%B1%E8%A7%86.js",
       "timeout": 20
+    },
+    {
+      "key": "wogg_4k",
+      "name": "4K·玩偶弹幕",
+      "type": 3,
+      "api": "csp_Wogg",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 0,
+      "timeout": 20,
+      "ext": ""
+    },
+    {
+      "key": "wogg_bili",
+      "name": "4K·玩偶影视",
+      "type": 3,
+      "api": "csp_Wogg",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 0,
+      "timeout": 20,
+      "ext": ""
     }
   ],
   "lives": [
