@@ -136,7 +136,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     },
@@ -201,7 +201,7 @@
         {
           "category": 2,
           "name": "skip_loop_filter",
-          "value": "48"
+          "value": "0"
         }
       ]
     }
