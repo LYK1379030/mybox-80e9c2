@@ -1388,13 +1388,13 @@ def main():
         # 建安资源已剔除：它的播放地址是爱奇艺网页（iqiyi.com/v_xxx.html），
         # 不是 m3u8 直链，需要客户端解析器，不符合「点开即播」。
         {"key":"fs_fftv","name":"非凡直连", "type":1, "api":"https://ffzy.tv/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
-        {"key":"fs_bf",  "name":"暴风资源", "type":1, "api":"https://lzzy.tv/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
+        {"key":"fs_bf",  "name":"暴风资源", "type":1, "api": "https://lzzy.tv/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
         {"key":"fs_ff",  "name":"非凡影视", "type":1, "api":"http://ffzy.tv/api.php/provide/vod/", "searchable":1,"quickSearch":1,"changeable":1},
-        {"key":"fs_dytt","name":"电影天堂", "type":1, "api":"https://dyttzy.tv/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
+        {"key":"fs_dytt","name":"电影天堂", "type":1, "api": "https://dyttzy.tv/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
         {"key":"fs_360", "name":"360资源",  "type":1, "api":"https://360zy.com/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
-        {"key":"fs_lzi", "name":"量子资源", "type":1, "api":"https://caiji.xgzyapi.com/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
-        {"key":"fs_sb",  "name":"速播资源", "type":1, "api":"https://api.zuidapi.com/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
-        {"key":"fs_suoni","name":"索尼资源", "type":1, "api":"https://suonizy.com/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
+        {"key":"fs_lzi", "name":"量子资源", "type":1, "api": "https://caiji.xgzyapi.com/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
+        {"key":"fs_sb",  "name":"速播资源", "type":1, "api": "https://api.zuidapi.com/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
+        {"key":"fs_suoni","name":"索尼资源", "type":1, "api": "https://suonizy.com/api.php/provide/vod", "searchable":1,"quickSearch":1,"changeable":1},
     ]
     # 结构对齐已验证可用的 c1.json。按更正后的范围（①②③可用 / ④⑤⑥失败）
     # 重算差异，发现两个键都能完美区分成败：spider 与 lives；
@@ -2752,13 +2752,13 @@ def _emit_aliases(site_root, out_root):
         {"key":"zj_ff","name":"非凡","type":1,"api":"http://ffzy.tv/api.php/provide/vod/","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
         {"key":"zj_ffb","name":"非凡备用","type":1,"api":"https://ffzy.tv/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
         {"key":"zj_xj","name":"香蕉资源","type":1,"api":"https://api.xjzyapi.com/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
-        {"key":"zj_bf","name":"暴风","type":1,"api":"https://lzzy.tv/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
-        {"key":"zj_dytt","name":"电影天堂","type":1,"api":"https://dyttzy.tv/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
-        {"key":"zj_lzi","name":"量子","type":1,"api":"https://caiji.xgzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
-        {"key":"zj_old","name":"老剧","type":1,"api":"https://www.lovedan.net/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
-        {"key":"zj_sb","name":"速播","type":1,"api":"https://api.zuidapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
+        {"key":"zj_bf","name":"暴风","type":1,"api": "https://lzzy.tv/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
+        {"key":"zj_dytt","name":"电影天堂","type":1,"api": "https://dyttzy.tv/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
+        {"key":"zj_lzi","name":"量子","type":1,"api": "https://caiji.xgzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
+        {"key":"zj_old","name":"老剧","type":1,"api": "https://www.lovedan.net/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
+        {"key":"zj_sb","name":"速播","type":1,"api": "https://api.zuidapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
         {"key":"zj_dz","name":"大众资源","type":1,"api":"https://cdn.dzzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
-        {"key":"zj_hq","name":"高清精选","type":1,"api":"https://360zy.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
+        {"key":"zj_hq","name":"高清精选","type":1,"api": "https://360zy.com/api.php/provide/vod","searchable":1,"quickSearch":1,"changeable":1,"timeout":5},
     ]
     # 【P0-fix】ZHIJIE_SITES 全部无 categories → 必须兜底注入默认白名单，
     # 否则 FongMi 因缺 categories 而全分类放行（含成人分类）。
