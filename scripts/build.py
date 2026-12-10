@@ -359,6 +359,14 @@ AGIT_MARK = "agit.ai/"
 # 实测已死的 API 端点（404 / 520 / 超时），命中即整条 site 剔除，
 # 避免点进去才卡住。键为「URL 前缀」，值为失败原因（写进 status.json）。
 DEAD_APIS = {
+    # 2026-12-10 live-tested dead (all channels timeout / DNS-blocked)
+    "https://bfzyapi.com": "TCP timeout all channels",
+    "https://caiji.dyttzyapi.com": "hostname-blocked",
+    "https://suoniapi.com": "hostname-blocked",
+    "https://subocaiji.com": "hostname-blocked",
+    "https://cj.lziapi.com": "ip-blocked",
+    "http://slapibf.com": "fake-line shared SHA",
+    "https://lovedan.net": "apex hijacked anti-fraud page",
     "https://api123.adys.app/xgapp.php/v3/": "HTTP 404",
     "https://sk100.tv/api.php/app/": "HTTP 520",
     "http://www.fuju2024.cc:8013/ruifenglb_api.php/v1.vod": "连接超时",
